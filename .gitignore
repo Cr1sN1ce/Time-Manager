@@ -1,0 +1,8 @@
+[Db]in/
+[Ob]j/
+*.user
+*.suo
+.vs/
+.idea/
+TimeManager
+TimeManager.exe
